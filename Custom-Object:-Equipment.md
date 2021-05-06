@@ -1,3 +1,10 @@
+### API Name: Equipment__c
+
+| Label  | Api Name | Data Type |
+| ------------- | ------------- |---|
 | Created By | CreatedByID  | Lookup(user) |
 | Last Modified By | LastModifiedById| 	Lookup(User) |
-| Owner | OwnerID | Lookup(User,Group) |
+| Equipment Type | Equipment_Type__c | Picklist
+| Quantity | Quantity__c | Number(18, 0)
+| Rig | Rig__c | Master-Detail(Rig)
+| Equipment # | Name | Auto Number
