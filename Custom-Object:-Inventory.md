@@ -2,7 +2,7 @@
 
 | Label | Api Name | Data Type | Notes |
 | ----- | -------- | --------- | ----- |
-| Inventory Name  | Name  | Auto Number | 
+| Inventory Name  | Name  | Auto Number |
 | InventorySelfLookup | InventorySelfLookup__c  | Lookup(Inventory) |
 | Item Price  | Item_Price__c  | Formula(Currency) |
 | Item Price (Text) | Item_Price_Text__c  | Formula (Text) |
@@ -13,7 +13,7 @@
 | Ore Type | Ore_Type__c  | Picklist |
 | Product | Product__c  | Lookup(Product) |
 | Rejected | Rejected__c  | Checkbox |
-| Status | Status__c  | Picklist |
+| Status | Status__c  | Picklist | Record status must be set to 'approved' in order for a purchase order to use the record. |
 | Unit Price | 	Unit_Price__c  | Picklist |
 | Weight | Weight__c  | Number(18, 0) |
 | Weight: Rejected | Weight_Rejected__c  | Number(18, 0) |
