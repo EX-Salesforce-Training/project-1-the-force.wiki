@@ -1,7 +1,7 @@
 ### API Name: Crew__c
 
-| Label  | Api Name | Data Type |
-| ------------- | ------------- |---|
+| Label | Api Name | Data Type | Notes |
+| ----- | -------- | --------- | ----- |
 | Crew Number  | Name  | Auto Number |
 | Created By | CreatedByID  | Lookup(user) |
 | Last Modified By | LastModifiedById| 	Lookup(User) |
