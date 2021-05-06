@@ -11,3 +11,7 @@
 | Purchase Order Number | Name | Auto Number
 | Rejected | Rejected__c | Checkbox
 | Status | Status__c | Picklist
+
+| Controlling Field | Dependent Field |
+| ---------------- | ------------- |
+| Rejected | Status 
