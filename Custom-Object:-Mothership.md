@@ -1,4 +1,4 @@
-### API Name: Crew__c
+### API Name: Mothership__c
 
 | Label | Api Name | Data Type | Notes |
 | ----- | -------- | --------- | ----- |
