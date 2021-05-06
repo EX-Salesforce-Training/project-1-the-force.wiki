@@ -8,9 +8,12 @@
 | Item Price (Text) | Item_Price_Text__c  | Formula (Text) |
 | Mining Site | Mining_Site_List__c  | Picklist |
 | Mining Site | Mining_Site__c | Lookup(Mining Site) |
-| Mining Site | Mining_Site_List__c  | Picklist |
-| Mining Site | Mining_Site_List__c  | Picklist |
-| Mining Site | Mining_Site_List__c  | Picklist |
-| Mining Site | Mining_Site_List__c  | Picklist |
-| Mining Site | Mining_Site_List__c  | Picklist |
-| Mining Site | Mining_Site_List__c  | Picklist |
+| Mothership | Mothership__c  | Lookup(Mothership) |
+| Number of Orders | 	Number_Of_Orders__c  | Roll-Up Summary (COUNT Purchase Orders)	 |
+| Ore Type | Ore_Type__c  | Picklist |
+| Product | Product__c  | Lookup(Product) |
+| Rejected | Rejected__c  | Checkbox |
+| Status | Status__c  | Picklist |
+| Unit Price | 	Unit_Price__c  | Picklist |
+| Weight | Weight__c  | Number(18, 0) |
+| Weight: Rejected | Weight_Rejected__c  | Number(18, 0) |
