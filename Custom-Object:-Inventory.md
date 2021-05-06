@@ -1,15 +1,15 @@
 ### API Name: Inventory__c
 
-| Label  | Api Name | Data Type |
-| ------------- | ------------- |---|
-| Inventory Name  | Name  | Auto Number |
+| Label | Api Name | Data Type | Notes |
+| ----- | -------- | --------- | ----- |
+| Inventory Name  | Name  | Auto Number | 
 | InventorySelfLookup | InventorySelfLookup__c  | Lookup(Inventory) |
 | Item Price  | Item_Price__c  | Formula(Currency) |
 | Item Price (Text) | Item_Price_Text__c  | Formula (Text) |
 | Mining Site | Mining_Site_List__c  | Picklist |
 | Mining Site | Mining_Site__c | Lookup(Mining Site) |
 | Mothership | Mothership__c  | Lookup(Mothership) |
-| Number of Orders | 	Number_Of_Orders__c  | Roll-Up Summary (COUNT Purchase Orders)	 |
+| Number of Orders | 	Number_Of_Orders__c  | Roll-Up Summary (COUNT Purchase Orders) |
 | Ore Type | Ore_Type__c  | Picklist |
 | Product | Product__c  | Lookup(Product) |
 | Rejected | Rejected__c  | Checkbox |
