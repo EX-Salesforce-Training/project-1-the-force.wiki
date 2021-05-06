@@ -1,4 +1,4 @@
-### API Name: Product_Orders__c
+### API Name: Rig__c
 
 | Label | Api Name | Data Type | Notes |
 | ----- | -------- | --------- | ----- |
