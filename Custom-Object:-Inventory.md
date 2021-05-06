@@ -13,7 +13,7 @@
 | Ore Type | Ore_Type__c  | Picklist |
 | Product | Product__c  | Lookup(Product) |
 | Rejected | Rejected__c  | Checkbox |
-| Status | Status__c  | Picklist | Record status must be set to 'approved' in order for a purchase order to use the record. |
+| Status | Status__c  | Picklist | Record status must be set to 'approved' in order for a Purchase Order to reference the record. |
 | Unit Price | 	Unit_Price__c  | Picklist |
 | Weight | Weight__c  | Number(18, 0) |
 | Weight: Rejected | Weight_Rejected__c  | Number(18, 0) |
