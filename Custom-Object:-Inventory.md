@@ -9,7 +9,7 @@
 | Mining Site | Mining_Site_List__c  | Picklist |
 | Mining Site | Mining_Site__c | Lookup(Mining Site) |
 | Mothership | Mothership__c  | Lookup(Mothership) |
-| Number of Orders | 	Number_Of_Orders__c  | Roll-Up Summary (COUNT Purchase Orders) |
+| Number of Orders | 	Number_Of_Orders__c  | Roll-Up Summary (COUNT Purchase Orders) must be 0 for a Purchase Order to reference the record. |
 | Ore Type | Ore_Type__c  | Picklist |
 | Product | Product__c  | Lookup(Product) |
 | Rejected | Rejected__c  | Checkbox |
