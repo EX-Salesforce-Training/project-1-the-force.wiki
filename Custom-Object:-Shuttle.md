@@ -1,5 +1,7 @@
 ### API Name: Shuttle__c
 
+Shuttles transport Crew Members to and from Mining Sites; this object exists but was not extensively implemented.
+
 | Label | Api Name | Data Type | Notes |
 | ----- | -------- | --------- | ----- |
 | Created By | CreatedById | Lookup(User)			
