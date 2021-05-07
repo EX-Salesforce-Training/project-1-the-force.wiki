@@ -1,8 +1,6 @@
 ### API Name: Equipment__c
 
-Includes various Equipment items such as space suits, mining lasers, tractor beams, hovering minecarts, drills, and laser guns 
-
-(A-P/Ex. Laser Rifle stands for 'Anti-Personnel/Extraterrestrial' (lol)); It is the child of Rig, where the Equipment is stored. Although this object exists, it is not extensively implemented. 
+Includes various Equipment items such as space suits, mining lasers, tractor beams, hovering minecarts, drills, and laser guns (APEX Laser Rifle stands for 'Anti-Personnel/Extraterrestrial' (lol)); It is the child of Rig, where the Equipment is stored. Although this object exists, it is not extensively implemented. 
 
 | Label | Api Name | Data Type | Notes |
 | ----- | -------- | --------- | ----- |
