@@ -8,7 +8,7 @@
 | Item Price (Text) | Item_Price_Text__c  | Formula (Text) | Displays the value of Item_Price__c as a text field that abbreviates prices based on the following criteria: Under $10,000,000 divides by 1,000 and displays with 'K', $10,000,000 or higher divides by 1,000,000 and displays with 'MM'.
 | Mining Site | Mining_Site_List__c  | Picklist | Allows to select the Mining Site (an asteroid) where the item was extracted from a picklist; I preferred this over using the Mining_Site__c lookup. |
 | Mining Site | Mining_Site__c | Lookup(Mining Site) |
-| Mothership | Mothership__c  | Lookup(Mothership) |
+| Mothership | Mothership__c  | Lookup(Mothership) | The Mothership where the Inventory is being stored; Asteria currently only has one Mothership. |
 | Number of Orders | 	Number_Of_Orders__c  | Roll-Up Summary (COUNT Purchase Orders) | Must be '0' in order to create a new Purchase Order for the item |
 | Ore Type | Ore_Type__c  | Picklist | Determines which of the following items the Inventory records represents: Diamond, Gold, Silver, Platinum, Iridium, Palladium, Rhodium. |
 | Product | Product__c  | Lookup(Product) | A lookup to the Product record that represents the Ore_Type__c of the Inventory item; this allows Inventory price information to be stored in a Price Book. |
