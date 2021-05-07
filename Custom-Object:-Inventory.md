@@ -16,4 +16,4 @@
 | Status | Status__c  | Picklist | Record status must be set to 'approved' in order for a Purchase Order to reference the record. |
 | Unit Price | 	Unit_Price__c  | Picklist | The per-unit price for an Inventory item, based on the Ore Type |
 | Weight | Weight__c  | Number(18, 0) | The weight of the ore in the Inventory record; combines with the unit price to calculate the item price. |
-| Weight: Rejected | Weight_Rejected__c  | Number(18, 0) | If an Inventory record is rejected during the approval process, a custom process checks the 'Rejected__c' checkbox to true, changes its weight to 0 and moves the value to the 'Weight: Rejected field' (this ensures that rejected items are not included in the summary fields of the Inventory tab's Kanban display. |
+| Weight: Rejected | Weight_Rejected__c  | Number(18, 0) | If an Inventory record is rejected during the approval process, a custom process checks the 'Rejected__c' checkbox to true, changes its weight to 0 and moves the value to the 'Weight: Rejected field' (this ensures that rejected items are not included in the summary fields of the Inventory tab's Kanban display). |
