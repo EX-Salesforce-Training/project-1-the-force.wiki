@@ -1,5 +1,7 @@
 ### API Name: Rig__c
 
+The Rig is located on a Mining Site, and Crew Members are assigned to work each Rig based on their Squad; this object exists but was not extensively implemented.
+
 | Label | Api Name | Data Type | Notes |
 | ----- | -------- | --------- | ----- |
 | Created By | CreatedById | Lookup(User)			
