@@ -5,7 +5,7 @@
 | Inventory Name  | Name  | Auto Number |
 | InventorySelfLookup | InventorySelfLookup__c  | Lookup(Inventory) |
 | Item Price  | Item_Price__c  | Formula(Currency) | Calculates the Inventory item's price based on the formula: Unit_Price__c * Weight__c.
-| Item Price (Text) | Item_Price_Text__c  | Formula (Text) | Displays the value of Item_Price__c as a text field that abbreviates prices based on the following criteria: Under $10,000,000 divides by 1,000 and displays with K, $10,000,000 or higher divides by 1,000,000 and displays with MM.
+| Item Price (Text) | Item_Price_Text__c  | Formula (Text) | Displays the value of Item_Price__c as a text field that abbreviates prices based on the following criteria: Under $10,000,000 divides by 1,000 and displays with 'K', $10,000,000 or higher divides by 1,000,000 and displays with 'MM'.
 | Mining Site | Mining_Site_List__c  | Picklist |
 | Mining Site | Mining_Site__c | Lookup(Mining Site) |
 | Mothership | Mothership__c  | Lookup(Mothership) |
