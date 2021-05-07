@@ -14,6 +14,6 @@
 | Product | Product__c  | Lookup(Product) |
 | Rejected | Rejected__c  | Checkbox |
 | Status | Status__c  | Picklist | Record status must be set to 'approved' in order for a Purchase Order to reference the record. |
-| Unit Price | 	Unit_Price__c  | Picklist |
+| Unit Price | 	Unit_Price__c  | Picklist | The per-unit price for an Inventory item, based on the Ore Type |
 | Weight | Weight__c  | Number(18, 0) |
-| Weight: Rejected | Weight_Rejected__c  | Number(18, 0) |
+| Weight: Rejected | Weight_Rejected__c  | Number(18, 0) | If an Inventory record is Status: 'Rejected', a custom process changes its weight to 0 and moves the value to the 'Weight: Rejected field' |
