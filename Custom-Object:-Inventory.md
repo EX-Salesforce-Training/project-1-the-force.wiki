@@ -10,7 +10,7 @@
 | Mining Site | Mining_Site__c | Lookup(Mining Site) |
 | Mothership | Mothership__c  | Lookup(Mothership) |
 | Number of Orders | 	Number_Of_Orders__c  | Roll-Up Summary (COUNT Purchase Orders) | Must be '0' in order to create a new Purchase Order for the item |
-| Ore Type | Ore_Type__c  | Picklist |
+| Ore Type | Ore_Type__c  | Picklist | Determines which of the following items the Inventory records represents: Diamond, Gold, Silver, Platinum, Iridium, Palladium, Rhodium. |
 | Product | Product__c  | Lookup(Product) | A lookup to the Product record that represents the Ore_Type__c of the Inventory item; this allows Inventory price information to be stored in a Price Book. |
 | Rejected | Rejected__c  | Checkbox |
 | Status | Status__c  | Picklist | Record status must be set to 'approved' in order for a Purchase Order to reference the record. |
